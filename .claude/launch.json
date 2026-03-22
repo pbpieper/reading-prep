@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "reading-prep",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "5181"],
+      "port": 5181
+    }
+  ]
+}
